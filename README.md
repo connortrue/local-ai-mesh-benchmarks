@@ -12,7 +12,7 @@ A 4 GB, two-core Celeron Chromebook, no GPU, everything on the CPU. That size is
 
 ## What was measured
 
-128 cases across nine suites:
+124 cases across nine suites:
 
 | suite | cases | question it answers |
 | --- | --- | --- |
@@ -22,7 +22,7 @@ A 4 GB, two-core Celeron Chromebook, no GPU, everything on the CPU. That size is
 | reasoning | 16 | Arithmetic, word problems, ordering, calendar, comparison. |
 | context | 11 | Needle recall at three depths, multi-turn memory, summarising, counting. |
 | vision | 13 | Colour, counting, spatial layout, digits, a chart. |
-| godot | 17 | Does the reply parse on the pinned engine, and does a task-sized crib beat the full prompt? |
+| godot | 17 | Does the reply parse on the pinned engine, is it free of Godot 3 names, and does a task-sized crib or a pre-written skeleton beat the full one? |
 | perf | 16 | Cold load, warm latency, tokens/sec, prompt-eval cost, RAM, two sweeps and a prefix-cache probe. |
 | speech | 10 | Word error rate on ten self-recorded clips, with realtime factor and peak RSS. |
 
@@ -78,4 +78,4 @@ Plan around ~2.5 GB of model. Compressed swap in RAM is not extra RAM: a full 1.
 
 ## Version
 
-Bench 1.3.1. Each push to the private harness bumps the number in its VERSION file; the results above are from this version.
+Bench 1.5.0. Each push to the private harness bumps the number in its VERSION file. The suite counts above are from 1.5.0, where 17 cases were added and the total went from 107 to 124.
