@@ -1,3 +1,6 @@
+Copyright (c) 2026 Connor True.
+This work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0). To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/.
+
 # Local AI Mesh: Benchmarks
 
 Measured results for small local models on a 4 GB, two-core Chromebook. Results only: the harness and the machine's setup stay private, so this is the numbers and what they mean, not a how-to.
